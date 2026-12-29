@@ -14,6 +14,11 @@
         android:layout_width="match_parent" android:layout_height="wrap_content"
         android:text="Подключаемся к рынку…" android:textColor="#AAB2BE"
         android:textSize="9sp" android:paddingBottom="6dp"/>
+    <Button android:id="@+id/refresh_button"
+        android:layout_width="match_parent" android:layout_height="34dp"
+        android:text="↻  ОБНОВИТЬ" android:textAllCaps="false"
+        android:textColor="#FFFFFF" android:textSize="11sp"
+        android:backgroundTint="#263746" android:padding="0dp" />
 
     <TextView android:id="@+id/btc_price" android:layout_width="match_parent" android:layout_height="wrap_content"
         android:text="BTC  —" android:textColor="#FFFFFF" android:textSize="12sp"/>
