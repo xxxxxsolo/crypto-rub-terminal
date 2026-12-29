@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Crypto RUB Terminal</string>
+    <string name="widget_description">Криптовалюты и курсы валют с графиками за 30 дней</string>
+</resources>
