@@ -50,8 +50,8 @@
     <TextView android:id="@+id/xrp_change" android:layout_width="match_parent" android:layout_height="wrap_content"
         android:text="—" android:textColor="#AAB2BE" android:textSize="10sp"/>
 
-    <View android:layout_width="match_parent" android:layout_height="1dp"
-        android:background="#303640" android:layout_marginTop="4dp" android:layout_marginBottom="4dp"/>
+    <TextView android:layout_width="match_parent" android:layout_height="1dp"
+        android:background="#303640" android:text=""/>
     <TextView android:id="@+id/usdrub" android:layout_width="match_parent" android:layout_height="wrap_content"
         android:text="USD/RUB  — ₽" android:textColor="#FFFFFF" android:textSize="11sp"/>
     <TextView android:id="@+id/eurrub" android:layout_width="match_parent" android:layout_height="wrap_content"
