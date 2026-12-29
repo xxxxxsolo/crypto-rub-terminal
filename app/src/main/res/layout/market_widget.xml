@@ -2,58 +2,58 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:padding="12dp"
+    android:padding="10dp"
     android:background="#101216">
 
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:gravity="center_vertical"
-        android:orientation="horizontal">
-        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
-            android:layout_weight="1" android:text="CRYPTO RUB TERMINAL"
-            android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="14sp"/>
-        <TextView android:id="@+id/status" android:layout_width="wrap_content"
-            android:layout_height="wrap_content" android:text="ЗАГРУЗКА"
-            android:textColor="#8B929E" android:textSize="9sp"/>
-    </LinearLayout>
+    <TextView android:id="@+id/status"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="CRYPTO RUB TERMINAL · ЗАГРУЗКА"
+        android:textColor="#20C997" android:textStyle="bold" android:textSize="12sp"/>
 
-    <TextView android:id="@+id/updated" android:layout_width="match_parent"
-        android:layout_height="wrap_content" android:text="Котировки обновляются онлайн"
-        android:textColor="#858D99" android:textSize="9sp" android:paddingTop="3dp"
-        android:paddingBottom="8dp"/>
+    <TextView android:id="@+id/updated"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Подключаемся к рынку…" android:textColor="#AAB2BE"
+        android:textSize="9sp" android:paddingBottom="6dp"/>
 
-    <!-- Each row contains current price, 24h change and a 30-day sparkline. -->
-    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:orientation="vertical">
-        <include layout="@layout/coin_row_btc"/>
-        <include layout="@layout/coin_row_eth"/>
-        <include layout="@layout/coin_row_bnb"/>
-        <include layout="@layout/coin_row_sol"/>
-        <include layout="@layout/coin_row_xrp"/>
-    </LinearLayout>
+    <TextView android:id="@+id/btc_price" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="BTC  —" android:textColor="#FFFFFF" android:textSize="12sp"/>
+    <ImageView android:id="@+id/btc_chart" android:layout_width="match_parent" android:layout_height="22dp"
+        android:contentDescription="BTC график за 30 дней"/>
+    <TextView android:id="@+id/btc_change" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="—" android:textColor="#AAB2BE" android:textSize="10sp"/>
+
+    <TextView android:id="@+id/eth_price" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="ETH  —" android:textColor="#FFFFFF" android:textSize="12sp"/>
+    <ImageView android:id="@+id/eth_chart" android:layout_width="match_parent" android:layout_height="22dp"
+        android:contentDescription="ETH график за 30 дней"/>
+    <TextView android:id="@+id/eth_change" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="—" android:textColor="#AAB2BE" android:textSize="10sp"/>
+
+    <TextView android:id="@+id/bnb_price" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="BNB  —" android:textColor="#FFFFFF" android:textSize="12sp"/>
+    <ImageView android:id="@+id/bnb_chart" android:layout_width="match_parent" android:layout_height="22dp"
+        android:contentDescription="BNB график за 30 дней"/>
+    <TextView android:id="@+id/bnb_change" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="—" android:textColor="#AAB2BE" android:textSize="10sp"/>
+
+    <TextView android:id="@+id/sol_price" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="SOL  —" android:textColor="#FFFFFF" android:textSize="12sp"/>
+    <ImageView android:id="@+id/sol_chart" android:layout_width="match_parent" android:layout_height="22dp"
+        android:contentDescription="SOL график за 30 дней"/>
+    <TextView android:id="@+id/sol_change" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="—" android:textColor="#AAB2BE" android:textSize="10sp"/>
+
+    <TextView android:id="@+id/xrp_price" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="XRP  —" android:textColor="#FFFFFF" android:textSize="12sp"/>
+    <ImageView android:id="@+id/xrp_chart" android:layout_width="match_parent" android:layout_height="22dp"
+        android:contentDescription="XRP график за 30 дней"/>
+    <TextView android:id="@+id/xrp_change" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="—" android:textColor="#AAB2BE" android:textSize="10sp"/>
 
     <View android:layout_width="match_parent" android:layout_height="1dp"
-        android:background="#303640" android:layout_marginTop="5dp" android:layout_marginBottom="6dp"/>
-
-    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:text="КУРСЫ К РУБЛЮ" android:textColor="#AAB2BE"
-        android:textStyle="bold" android:textSize="10sp"/>
-
-    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:orientation="horizontal" android:paddingTop="5dp">
-        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
-            android:layout_weight="1" android:text="USD / RUB" android:textColor="#AAB2BE" android:textSize="11sp"/>
-        <TextView android:id="@+id/usdrub" android:layout_width="wrap_content"
-            android:layout_height="wrap_content" android:text="— ₽" android:textColor="#FFFFFF"
-            android:textStyle="bold" android:textSize="12sp"/>
-    </LinearLayout>
-    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:orientation="horizontal" android:paddingTop="3dp">
-        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
-            android:layout_weight="1" android:text="EUR / RUB" android:textColor="#AAB2BE" android:textSize="11sp"/>
-        <TextView android:id="@+id/eurrub" android:layout_width="wrap_content"
-            android:layout_height="wrap_content" android:text="— ₽" android:textColor="#FFFFFF"
-            android:textStyle="bold" android:textSize="12sp"/>
-    </LinearLayout>
+        android:background="#303640" android:layout_marginTop="4dp" android:layout_marginBottom="4dp"/>
+    <TextView android:id="@+id/usdrub" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="USD/RUB  — ₽" android:textColor="#FFFFFF" android:textSize="11sp"/>
+    <TextView android:id="@+id/eurrub" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="EUR/RUB  — ₽" android:textColor="#FFFFFF" android:textSize="11sp"/>
 </LinearLayout>
